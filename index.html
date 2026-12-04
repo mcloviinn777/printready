@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Print Ready by HFT</title>
+<meta name="description" content="Print Ready : l'extension Adobe Illustrator qui prépare vos fichiers pour l'impression. Fond perdu, CMJN, imposition des cartes, recouvrement bâche et billboard, stickers, DTF, laser. Fait au Maroc.">
+<meta property="og:title" content="Print Ready by HFT – vos fichiers prêts à imprimer">
+<meta property="og:description" content="Extension Illustrator : vérifie, corrige et exporte vos fichiers pour l'imprimerie. FR · العربية.">
+<meta property="og:image" content="img/logo-full.png">
+<link rel="icon" href="img/favicon.png">
+<link rel="canonical" href="https://mcloviinn777.github.io/printready/">
+<meta property="og:url" content="https://mcloviinn777.github.io/printready/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Print Ready by HFT", "applicationCategory": "DesignApplication", "operatingSystem": "Windows, macOS (Adobe Illustrator CC 2018+)", "description": "Extension Adobe Illustrator qui vérifie, corrige et exporte les fichiers pour l'impression : fond perdu, CMJN, imposition, recouvrement, stickers, DTF, laser.", "offers": {"@type": "AggregateOffer", "priceCurrency": "MAD", "lowPrice": "390", "highPrice": "1290"}, "author": {"@type": "Person", "name": "Elhassan Ftouhi (HFT)"}, "inLanguage": ["fr", "ar", "en"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Cairo:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: a confident print-shop tool, short sentences, Moroccan market, FR first, Arabic one tap away.
+IDEA: the page behaves like a print proof: crop marks frame each key picture, orange registration accents.
+PICTURE: the real Print Ready panel and the real 25-up card sheet, framed by crop marks.
+COLOUR and TYPE: warm black ground, brand orange #fe6907, white text; Archivo heavy for titles, Cairo for Arabic.
+LAYOUT: hero with panel + sheet, problems strip, features grid, videos, formats, steps, prices, FAQ, footer.
+*/
+:root{color-scheme:dark;--bg:#100c0a;--bg2:#17120f;--ink:#f6f2ee;--mut:#b9aea6;--or:#fe6907;--or2:#ff8a3d;--line:rgba(255,255,255,.1);--gl:rgba(255,255,255,.05)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+html[dir=rtl] body{font-family:Cairo,system-ui,sans-serif}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+.band{padding:clamp(56px,8vw,110px) 0}
+h1,h2,h3{line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.02em}
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{letter-spacing:0;line-height:1.3}
+h1{font-size:clamp(40px,6.2vw,76px);font-weight:900}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:900}
+h3{font-size:20px;font-weight:800}
+.or{color:var(--or)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:58ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px;border:0;cursor:pointer;transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--or2);outline-offset:3px}
+.b-or{background:var(--or);color:#fff}
+.b-wa{background:#22c55e;color:#062a14}
+.b-gh{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
+/* nav */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(16,12,10,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:22px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;letter-spacing:.06em;font-family:Archivo,sans-serif}
+.brand img{width:36px;height:36px}.brand span{color:var(--or)}
+.links{display:flex;gap:20px;flex:1;flex-wrap:wrap}
+.links a{text-decoration:none;color:var(--mut);font-weight:600;font-size:15px}.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:var(--mut);font:700 14px Archivo,Cairo,sans-serif;padding:8px 14px;cursor:pointer;min-height:40px}
+.lang button[aria-pressed=true]{background:var(--or);color:#fff}
+@media(max-width:860px){.links{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(600px 420px at 85% 20%,rgba(254,105,7,.28),transparent 70%),radial-gradient(500px 400px at 5% 90%,rgba(47,107,255,.14),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(40px,6vw,80px)}
+.tag{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:14px;color:var(--or2);border:1px solid rgba(254,105,7,.4);border-radius:999px;padding:6px 14px;margin-bottom:20px}
+.hero p.lead{margin:22px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:var(--mut);font-size:14px}
+.trust b{color:var(--ink)}
+.stage{position:relative;min-height:520px}
+.crop{position:absolute;inset:-14px;pointer-events:none}
+.crop i{position:absolute;width:26px;height:26px;border-color:var(--or);border-style:solid}
+.crop i:nth-child(1){left:0;top:0;border-width:3px 0 0 3px}.crop i:nth-child(2){right:0;top:0;border-width:3px 3px 0 0}
+.crop i:nth-child(3){left:0;bottom:0;border-width:0 0 3px 3px}.crop i:nth-child(4){right:0;bottom:0;border-width:0 3px 3px 0}
+.sheet{position:absolute;inset:40px 0 auto 60px;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.6);transform:rotate(-3deg)}
+.panel{position:absolute;width:44%;max-width:270px;left:0;bottom:0;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.7);border:1px solid var(--line)}
+html[dir=rtl] .sheet{inset:40px 60px auto 0;transform:rotate(3deg)}html[dir=rtl] .panel{left:auto;right:0}
+.badge{position:absolute;right:6%;bottom:18%;background:var(--or);color:#fff;font-weight:900;border-radius:16px;padding:12px 18px;line-height:1.1;box-shadow:0 20px 40px rgba(0,0,0,.5);font-size:15px}
+.badge b{display:block;font-size:34px}
+html[dir=rtl] .badge{right:auto;left:6%}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.stage{min-height:420px}}
+@media(max-width:600px){.stage{min-height:330px}.sheet{inset:20px 0 auto 30px}.badge b{font-size:26px}}
+/* problems */
+.pains{background:var(--bg2);border-block:1px solid var(--line)}
+.pains .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;padding-block:34px}
+.pain{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--mut)}
+.pain svg{flex:none;margin-top:3px}.pain b{color:var(--ink);display:block;font-size:16px}
+@media(max-width:900px){.pains .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pains .wrap{grid-template-columns:1fr}}
+/* features */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:38px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-3px);border-color:rgba(254,105,7,.45)}
+.ic{width:46px;height:46px;border-radius:14px;background:rgba(254,105,7,.14);display:grid;place-items:center;margin-bottom:14px;color:var(--or)}
+.card p{color:var(--mut);margin:8px 0 0;font-size:15.5px}
+.card.big{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:center}
+.card.big img{border-radius:12px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.big{grid-column:span 2}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.card.big{grid-column:auto;grid-template-columns:1fr}}
+/* videos */
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.vid{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000}
+.vid video{width:100%;aspect-ratio:9/16;object-fit:cover}
+.vid p{margin:0;padding:12px 16px;font-weight:700;font-size:15px;background:var(--bg2)}
+@media(max-width:760px){.vids{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:6px}.vid{flex:0 0 72%;scroll-snap-align:start}}
+/* formats */
+.formats{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.formats span{border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:15px;background:var(--gl)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{position:relative;padding-top:58px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;inset-inline-start:0;width:44px;height:44px;border-radius:50%;background:var(--or);color:#fff;font-weight:900;font-size:20px;display:grid;place-items:center}
+.step p{color:var(--mut);margin:6px 0 0;font-size:15.5px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* prices */
+.prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+.plan{border:1px solid var(--line);border-radius:22px;padding:26px 22px;display:flex;flex-direction:column;background:var(--gl)}
+.plan.hot{border-color:var(--or);background:linear-gradient(170deg,rgba(254,105,7,.18),rgba(254,105,7,.03))}
+.plan .nm{font-weight:800;color:var(--or2);font-size:15px}
+.plan .pr{font-size:44px;font-weight:900;margin:10px 0 0;white-space:nowrap;letter-spacing:-.02em}
+.plan .pr small{font-size:17px;color:var(--mut);font-weight:700}
+.plan .sb{color:var(--mut);font-size:14.5px;margin:4px 0 18px}
+.plan ul{list-style:none;padding:0;margin:0 0 22px;flex:1}
+.plan li{padding:6px 0;font-size:15px;border-bottom:1px dashed var(--line)}
+.plan .btn{width:100%}
+.pay{margin-top:22px;color:var(--mut);font-size:15px;text-align:center}
+@media(max-width:1000px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prices{grid-template-columns:1fr}}
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--or);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin:10px 0 0}
+/* final + footer */
+.final{text-align:center;background:radial-gradient(600px 300px at 50% 100%,rgba(254,105,7,.25),transparent 70%)}
+.final img{width:min(380px,80%);margin:0 auto 26px}
+.final .cta{justify-content:center;margin-top:26px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.card:hover,.btn:hover{transform:none}}
+.gds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.gd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:var(--gl);text-decoration:none;font-weight:700}.gd:hover{border-color:var(--or)}.gd b{color:var(--or)}html[dir=rtl] .gd b{transform:scaleX(-1)}@media(max-width:640px){.gds{grid-template-columns:1fr}}
+.wafab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#22c55e;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Menu">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt=""> PRINT <span>READY</span></a>
+    <div class="links">
+      <a href="#features" data-i="n1">Fonctionnalités</a>
+      <a href="#videos" data-i="n2">Vidéos</a>
+      <a href="#prix" data-i="n3">Prix</a>
+      <a href="#faq" data-i="n4">Questions</a>
+      <a href="guides/index.html" data-i="n5">Guides</a>
+    </div>
+    <div class="lang" role="group" aria-label="Langue">
+      <button type="button" data-l="fr" aria-pressed="true">FR</button>
+      <button type="button" data-l="ar" aria-pressed="false">ع</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow"></div>
+  <div class="wrap">
+    <div>
+      <div class="tag" data-i="tag">Extension Adobe Illustrator · Fait au Maroc</div>
+      <h1 data-i="h1">Vos fichiers <span class="or">prêts à imprimer</span>, en un clic.</h1>
+      <p class="lead" data-i="lead">Print Ready vérifie vos designs, corrige le format, le fond perdu et les couleurs avec votre accord, puis exporte le bon fichier pour l'imprimerie : cartes, flyers, menus, roll-up, bâche, billboard, stickers, DTF et laser.</p>
+      <div class="cta">
+        <a class="btn b-wa wa" href="#" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg><span data-i="cta1">Commander sur WhatsApp</span></a>
+        <a class="btn b-gh wa" data-msg="demo" href="#" target="_blank" rel="noopener" data-i="cta2">Démo gratuite</a>
+      </div>
+      <div class="trust"><span data-i="t1"><b>Illustrator CC 2018+</b> · Windows et Mac</span><span data-i="t2"><b>FR · ع · EN</b></span><span data-i="t3"><b>Paiement unique</b></span></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <img class="sheet" src="img/sheet-sra3.jpg" alt="">
+      <div class="crop" style="inset:26px -10px auto 46px;height:calc(100% - 140px)"><i></i><i></i><i></i><i></i></div>
+      <img class="panel" src="img/panel-s2.jpg" alt="">
+      <div class="badge"><b>25</b><span data-i="badge">cartes / feuille SRA3</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="pains" aria-label="Problèmes réglés">
+  <div class="wrap">
+    <div class="pain reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fe6907" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-i="p1">Fond perdu oublié</b><span data-i="p1s">Étendu proprement, 3 mm ou ce qu'il faut.</span></span></div>
+    <div class="pain reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fe6907" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-i="p2">Fichier en RVB</b><span data-i="p2s">Passé en CMJN avant l'impression.</span></span></div>
+    <div class="pain reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fe6907" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-i="p3">Mauvais format</b><span data-i="p3s">Remis à la bonne taille, sans toucher au texte.</span></span></div>
+    <div class="pain reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fe6907" stroke-width="2.4" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><b data-i="p4">Bâche trop large</b><span data-i="p4s">Découpée en lés pour votre machine.</span></span></div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i="fh">Tout ce qu'il faut pour <span class="or">l'imprimerie</span></h2><p class="lead" data-i="fl">Rien n'est modifié sans votre accord. Le texte de votre design n'est jamais touché.</p></div>
+    <div class="grid">
+      <div class="card big reveal"><div><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3 data-i="f1">Vérifie, puis corrige avec votre accord</h3><p data-i="f1p">Le panneau liste ce qui bloque l'impression : format, fond perdu, couleurs, images trop légères. Vous cochez, il corrige. Rien de plus.</p></div><img src="img/panel-s1.jpg" alt="Panneau Print Ready avec 3 problèmes trouvés" loading="lazy" style="max-width:240px;justify-self:center"></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="5"/><rect x="14" y="3" width="7" height="5"/><rect x="3" y="11" width="7" height="5"/><rect x="14" y="11" width="7" height="5"/></svg></div><h3 data-i="f2">Imposition des cartes</h3><p data-i="f2p">25 cartes par feuille SRA3, collées bord à bord : une seule coupe entre elles, aucune erreur de découpe.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14"/><path d="M8 5v14M14 5v14"/></svg></div><h3 data-i="f3">Recouvrement grands formats</h3><p data-i="f3p">Bâche, billboard, mur : tapez la largeur de votre machine (105 cm…). Lés verticaux ou horizontaux, recouvrement, export PDF, TIFF ou JPG lé par lé.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="4"/></svg></div><h3 data-i="f4">Stickers avec ligne de découpe</h3><p data-i="f4p">Contour, cercle ou rectangle arrondi en couleur CutContour, prêt pour le plotter.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z" stroke-dasharray="2 3"/><path d="M8 15l3-4 2 3 3-5"/></svg></div><h3 data-i="f5">DTF</h3><p data-i="f5p">PNG transparent à 300 ppi ou PDF/X-4, avec option miroir. La couche blanche reste au RIP.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v6M5 9l7 13 7-13"/></svg></div><h3 data-i="f6">Découpe et gravure laser</h3><p data-i="f6p">DXF, SVG ou PDF à la taille réelle en mm, lignes de coupe en filet 0,01 mm.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15h6"/></svg></div><h3 data-i="f7">PDF prêt et plus léger</h3><p data-i="f7p">PDF/X-1a ou X-4, polices incluses, images optimisées sans perte visible : le fichier pèse moins de Mo.</p></div>
+      <div class="card reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3 data-i="f8">Français, العربية, English</h3><p data-i="f8p">Tout le panneau et tous les messages changent de langue en un clic.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="videos" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i="vh">Regardez-le <span class="or">travailler</span></h2><p class="lead" data-i="vl">17 secondes chacune, filmées avec la vraie extension.</p></div>
+    <div class="vids">
+      <figure class="vid reveal" style="margin:0"><video src="video/promo1.mp4" poster="img/poster1.jpg" controls muted playsinline preload="none"></video><p data-i="v1">Cartes : 25 par feuille</p></figure>
+      <figure class="vid reveal" style="margin:0"><video src="video/promo2.mp4" poster="img/poster2.jpg" controls muted playsinline preload="none"></video><p data-i="v2">Billboard 4 × 3 m en lés de 105 cm</p></figure>
+      <figure class="vid reveal" style="margin:0"><video src="video/promo3.mp4" poster="img/poster3.jpg" controls muted playsinline preload="none"></video><p data-i="v3">Vérifie, corrige, en 3 langues</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head reveal" style="margin-bottom:22px"><h2 data-i="fmh">Tous vos <span class="or">formats</span></h2></div>
+    <div class="formats reveal">
+      <span data-i="fm1">Cartes de visite</span><span data-i="fm2">Bons / vouchers</span><span data-i="fm3">Flyers A5 · A4</span><span data-i="fm4">Dépliants</span><span data-i="fm5">Menus</span><span data-i="fm6">Affiches</span><span data-i="fm7">Roll-up</span><span data-i="fm8">Bâche</span><span data-i="fm9">Façade</span><span data-i="fm10">Billboard 4×3 m</span><span data-i="fm11">Mur</span><span data-i="fm12">Stickers</span><span>DTF</span><span data-i="fm13">Laser</span><span data-i="fm14">Format libre</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i="sh">Comment ça <span class="or">marche</span></h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3 data-i="s1">Choisissez le format</h3><p data-i="s1p">Dans le panneau, ou créez un nouveau document directement au bon format avec les repères.</p></div>
+      <div class="step reveal"><h3 data-i="s2">Vérifiez</h3><p data-i="s2p">Print Ready liste tout ce qui pose problème pour l'impression.</p></div>
+      <div class="step reveal"><h3 data-i="s3">Approuvez</h3><p data-i="s3p">Cochez les corrections que vous acceptez. Il corrige seulement celles-là.</p></div>
+      <div class="step reveal"><h3 data-i="s4">Exportez</h3><p data-i="s4p">PDF d'impression, planche de cartes, lés, DTF, laser : le bon fichier pour la bonne machine.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="prix">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i="ph">Un seul paiement, <span class="or">licence à vie</span></h2><p class="lead" data-i="pl">Une clé par ordinateur. Testez gratuitement : le mode démo fait déjà la vérification.</p></div>
+    <div class="prices">
+      <div class="plan reveal"><div class="nm" data-i="pl1">Offre de lancement</div><div class="pr">390 <small>MAD</small></div><div class="sb" data-i="pl1s">1 PC · places limitées</div><ul><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_up">Mises à jour de la version 1</li><li data-i="i_sup">Aide sur WhatsApp</li></ul><a class="btn b-gh wa" data-plan="Offre de lancement" href="#" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
+      <div class="plan reveal"><div class="nm" data-i="pl2">Designer</div><div class="pr">590 <small>MAD</small></div><div class="sb" data-i="pl2s">1 PC · licence à vie</div><ul><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_up">Mises à jour de la version 1</li><li data-i="i_sup">Aide sur WhatsApp</li></ul><a class="btn b-gh wa" data-plan="Designer" href="#" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
+      <div class="plan hot reveal"><div class="nm" data-i="pl3">Imprimerie</div><div class="pr">1 290 <small>MAD</small></div><div class="sb" data-i="pl3s">3 PC · licence à vie</div><ul><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_up">Mises à jour de la version 1</li><li data-i="i_inst">Aide à l'installation</li></ul><a class="btn b-or wa" data-plan="Imprimerie 3 PC" href="#" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
+      <div class="plan reveal"><div class="nm" data-i="pl4">Grande imprimerie</div><div class="pr">+300 <small>MAD</small></div><div class="sb" data-i="pl4s">par PC à partir du 4e</div><ul><li data-i="i_ex">Ex. 5 PC = 1 890 MAD</li><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_inst">Aide à l'installation</li></ul><a class="btn b-gh wa" data-plan="Grande imprimerie" href="#" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
+    </div>
+    <p class="pay reveal"><a class="btn b-gh wa" data-msg="demo" href="#" target="_blank" rel="noopener" data-i="demo2">Demander la démo gratuite</a></p>
+    <p class="pay reveal" data-i="pay">Paiement par virement CIH Bank, Attijariwafa bank ou PayPal. Clé envoyée sur WhatsApp après paiement.</p>
+  </div>
+</section>
+
+<section class="band" id="guides">
+  <div class="wrap">
+    <div class="head reveal"><h2 data-i="gh">Guides <span class="or">gratuits</span></h2><p class="lead" data-i="gl">Les réponses aux questions que tout graphiste se pose avant d'envoyer un fichier à l'imprimerie.</p></div>
+    <div class="gds"><a class="gd reveal" href="guides/fond-perdu-illustrator.html"><span data-i="g1">Fond perdu sur Illustrator</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/imposition-carte-de-visite.html"><span data-i="g2">Imposer des cartes de visite sur SRA3</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/recouvrement-bache-billboard.html"><span data-i="g3">Recouvrement bâche et billboard</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/preparer-fichier-imprimerie.html"><span data-i="g4">Checklist fichier imprimerie</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/sticker-ligne-de-decoupe-cutcontour.html"><span data-i="g5">Ligne de découpe sticker CutContour</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/fichier-dtf-png-300-dpi.html"><span data-i="g6">Fichier DTF en PNG 300 dpi</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/fichier-decoupe-laser-dxf-svg.html"><span data-i="g7">Fichier laser DXF / SVG</span><b aria-hidden="true">→</b></a><a class="gd reveal" href="guides/tailles-standard-impression.html"><span data-i="g8">Tailles standard d'impression</span><b aria-hidden="true">→</b></a></div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="background:var(--bg2)">
+  <div class="wrap" style="max-width:860px">
+    <h2 class="reveal" data-i="qh" style="margin-bottom:20px">Questions <span class="or">fréquentes</span></h2>
+    <details><summary data-i="q1">Ça marche avec quelle version d'Illustrator ?</summary><p data-i="a1">Illustrator CC 2018 (version 22) et toutes les versions plus récentes, sur Windows et Mac.</p></details>
+    <details><summary data-i="q2">Est-ce que ça change mon design ou mon texte ?</summary><p data-i="a2">Non. Le panneau vous montre d'abord ce qu'il veut corriger et n'applique que ce que vous cochez. Le texte n'est jamais modifié ni vectorisé : les polices sont incluses dans le PDF.</p></details>
+    <details><summary data-i="q3">Je peux l'essayer avant d'acheter ?</summary><p data-i="a3">Oui. Sans clé, le mode démo fait la vérification complète de vos fichiers. La clé débloque les corrections et les exports.</p></details>
+    <details><summary data-i="q4">Comment je reçois ma clé ?</summary><p data-i="a4">Dans le panneau, cliquez « Obtenir une clé » : WhatsApp s'ouvre avec l'identifiant de votre ordinateur. Après paiement, vous recevez la clé, vous la collez, c'est activé.</p></details>
+    <details><summary data-i="q5">Et si je change d'ordinateur ?</summary><p data-i="a5">Chaque clé est liée à un ordinateur. Contactez-nous sur WhatsApp pour transférer votre licence.</p></details>
+    <details><summary data-i="q6">Ma machine imprime en 105 cm, ça marche ?</summary><p data-i="a6">Oui. Tapez n'importe quelle largeur de machine : Print Ready calcule les lés, le recouvrement et exporte chaque lé dans le format que votre machine accepte.</p></details>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap reveal">
+    <img src="img/logo-full.png" alt="Print Ready by HFT">
+    <h2 data-i="fh2">Moins d'erreurs. <span class="or">Plus d'impressions.</span></h2>
+    <div class="cta"><a class="btn b-wa wa" href="#" target="_blank" rel="noopener" data-i="cta1">Commander sur WhatsApp</a><a class="btn b-gh" href="https://www.instagram.com/by_hf7/" target="_blank" rel="noopener">Instagram @by_hf7</a></div>
+    <p style="color:var(--mut);margin-top:18px">WhatsApp : <bdi dir="ltr">+212 634 364 422</bdi></p>
+  </div>
+</section>
+
+<footer><div class="wrap"><span data-i="ft">Print Ready by HFT · Elhassan Ftouhi · Casablanca</span><span data-i="ft2">Adobe et Illustrator sont des marques d'Adobe. Print Ready est une extension indépendante.</span></div></footer>
+<a class="wafab wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#062a14" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const WA = "212634364422";
+const T = {
+ ar: {n5:"أدلة",gh:'أدلة <span class="or">مجانية</span>',gl:"أجوبة الأسئلة التي يطرحها كل مصمم قبل إرسال ملف للمطبعة (بالفرنسية).",g1:"هامش القص في Illustrator",g2:"ترتيب بطاقات الأعمال على SRA3",g3:"تقسيم الباش واللوحات الكبيرة",g4:"لائحة تجهيز ملف المطبعة",g5:"خط قص الملصقات CutContour",g6:"ملف DTF بصيغة PNG 300 dpi",g7:"ملف الليزر DXF / SVG",g8:"المقاسات القياسية للطباعة",demo2:"اطلب النسخة التجريبية المجانية",n1:"المميزات",n2:"فيديوهات",n3:"الأثمنة",n4:"أسئلة",tag:"إضافة لبرنامج Adobe Illustrator · صُنع في المغرب",
+  h1:'ملفاتك <span class="or">جاهزة للطباعة</span> بنقرة واحدة.',
+  lead:"Print Ready يفحص تصاميمك، يصحح المقاس وهامش القص والألوان بموافقتك، ثم يصدّر الملف المناسب للمطبعة: بطاقات، فلاير، قوائم، رول أب، باش، لوحات إشهارية، ملصقات، DTF وليزر.",
+  cta1:"اطلب عبر واتساب",cta2:"نسخة تجريبية مجانية",t1:"<b>Illustrator CC 2018+</b> · ويندوز وماك",t2:"<b>FR · ع · EN</b>",t3:"<b>دفعة واحدة</b>",badge:"بطاقة في ورقة SRA3",
+  p1:"نسيت هامش القص",p1s:"يُمدّ بشكل نظيف، 3 مم أو حسب الحاجة.",p2:"ملف RGB",p2s:"يتحول إلى CMYK قبل الطباعة.",p3:"مقاس خاطئ",p3s:"يرجع للمقاس الصحيح بدون لمس النص.",p4:"باش أعرض من الآلة",p4s:"يُقسّم حسب عرض آلتك.",
+  fh:'كل ما تحتاجه <span class="or">المطبعة</span>',fl:"لا شيء يتغير بدون موافقتك. نصوص تصميمك لا تُمس أبداً.",
+  f1:"يفحص ثم يصحح بموافقتك",f1p:"تعرض اللوحة ما يمنع الطباعة: المقاس، هامش القص، الألوان، الصور الضعيفة. تختار، وهو يصحح. لا أكثر.",
+  f2:"ترتيب بطاقات الأعمال",f2p:"25 بطاقة في ورقة SRA3 ملتصقة ببعضها: قطعة واحدة بين البطاقات، بدون أخطاء.",
+  f3:"تقسيم الطباعة الكبيرة",f3p:"باش، لوحات، جدران: اكتب عرض آلتك (105 سم…). قطع عمودية أو أفقية مع التداخل، وتصدير PDF أو TIFF أو JPG لكل قطعة.",
+  f4:"ملصقات مع خط القص",f4p:"حسب الشكل، دائرة أو مستطيل، بلون CutContour جاهز لآلة القص.",
+  f5:"DTF",f5p:"PNG شفاف بدقة 300 ppi أو PDF/X-4 مع خيار المرآة. الطبقة البيضاء تبقى لبرنامج RIP.",
+  f6:"القص والنقش بالليزر",f6p:"DXF أو SVG أو PDF بالمقاس الحقيقي بالمليمتر، وخطوط القص 0.01 مم.",
+  f7:"PDF جاهز وأخف",f7p:"PDF/X-1a أو X-4، الخطوط مضمنة، والصور محسّنة بدون فقدان واضح للجودة: ملف أخف.",
+  f8:"العربية، Français، English",f8p:"اللوحة وكل الرسائل تتغير لغتها بنقرة.",
+  vh:'شاهده <span class="or">يشتغل</span>',vl:"17 ثانية لكل فيديو، مصورة بالإضافة الحقيقية.",v1:"بطاقات: 25 في ورقة",v2:"لوحة 4 × 3 م مقسمة على 105 سم",v3:"فحص وإصلاح بثلاث لغات",
+  fmh:'كل <span class="or">الصيغ</span>',fm1:"بطاقات الأعمال",fm2:"قسائم",fm3:"فلاير A5 · A4",fm4:"مطويات",fm5:"قوائم الطعام",fm6:"ملصقات حائطية",fm7:"رول أب",fm8:"باش",fm9:"واجهات",fm10:"لوحة 4×3 م",fm11:"جدار",fm12:"ملصقات",fm13:"ليزر",fm14:"مقاس حر",
+  sh:'كيف <span class="or">يعمل</span>',s1:"اختر الصيغة",s1p:"من اللوحة، أو أنشئ مستنداً جديداً بالمقاس الصحيح مع الدلائل.",s2:"افحص",s2p:"يعرض Print Ready كل ما يعيق الطباعة.",s3:"وافق",s3p:"اختر التصحيحات التي تقبلها، وهو يطبقها فقط.",s4:"صدّر",s4p:"PDF للطباعة، ورقة البطاقات، القطع الكبيرة، DTF، ليزر: الملف الصحيح للآلة الصحيحة.",
+  ph:'دفعة واحدة، <span class="or">ترخيص مدى الحياة</span>',pl:"مفتاح لكل جهاز. جرّب مجاناً: الوضع التجريبي يقوم بالفحص.",
+  pl1:"عرض الإطلاق",pl1s:"جهاز واحد · عدد محدود",pl2:"مصمم",pl2s:"جهاز واحد · مدى الحياة",pl3:"مطبعة",pl3s:"3 أجهزة · مدى الحياة",pl4:"مطبعة كبيرة",pl4s:"لكل جهاز ابتداءً من الرابع",
+  i_all:"كل المميزات",i_up:"تحديثات الإصدار 1",i_sup:"مساعدة عبر واتساب",i_inst:"مساعدة في التثبيت",i_ex:"مثال: 5 أجهزة = 1890 درهم",choose:"اختر",
+  pay:"الدفع بتحويل بنكي CIH Bank أو Attijariwafa bank أو PayPal. يصلك المفتاح عبر واتساب بعد الدفع.",
+  qh:'أسئلة <span class="or">شائعة</span>',q1:"مع أي إصدار من Illustrator يعمل؟",a1:"Illustrator CC 2018 (الإصدار 22) وكل الإصدارات الأحدث، على ويندوز وماك.",
+  q2:"هل يغير تصميمي أو النص؟",a2:"لا. اللوحة تعرض أولاً ما تريد تصحيحه وتطبق فقط ما تختاره. النص لا يُعدل أبداً، والخطوط تُضمَّن في ملف PDF.",
+  q3:"هل يمكنني التجربة قبل الشراء؟",a3:"نعم. بدون مفتاح، الوضع التجريبي يفحص ملفاتك بالكامل. المفتاح يفتح التصحيح والتصدير.",
+  q4:"كيف أحصل على المفتاح؟",a4:"في اللوحة اضغط «احصل على مفتاح»: يفتح واتساب مع معرّف جهازك. بعد الدفع تتوصل بالمفتاح، تلصقه، ويتم التفعيل.",
+  q5:"وإذا غيرت الحاسوب؟",a5:"كل مفتاح مرتبط بجهاز واحد. تواصل معنا عبر واتساب لنقل الترخيص.",
+  q6:"آلتي تطبع بعرض 105 سم، هل يعمل؟",a6:"نعم. اكتب أي عرض: Print Ready يحسب القطع والتداخل ويصدّر كل قطعة بالصيغة التي تقبلها آلتك.",
+  fh2:'أخطاء أقل. <span class="or">طباعة أكثر.</span>',ft:"Print Ready by HFT · الحسن فتوحي · الدار البيضاء",ft2:"Adobe و Illustrator علامتان تجاريتان لشركة Adobe. Print Ready إضافة مستقلة."},
+ en: {n5:"Guides",gh:'Free <span class="or">guides</span>',gl:"Answers to the questions every designer asks before sending a file to print (in French).",g1:"Bleed in Illustrator",g2:"Business card imposition on SRA3",g3:"Banner and billboard tiling",g4:"Print file checklist",g5:"Sticker cut line (CutContour)",g6:"DTF file as 300 dpi PNG",g7:"Laser file DXF / SVG",g8:"Standard print sizes",demo2:"Ask for the free demo",n1:"Features",n2:"Videos",n3:"Pricing",n4:"FAQ",tag:"Adobe Illustrator extension · Made in Morocco",
+  h1:'Your files <span class="or">print-ready</span>, in one click.',
+  lead:"Print Ready checks your designs, fixes size, bleed and colours with your approval, then exports the right file for the print shop: cards, flyers, menus, roll-ups, banners, billboards, stickers, DTF and laser.",
+  cta1:"Order on WhatsApp",cta2:"Free demo",t1:"<b>Illustrator CC 2018+</b> · Windows and Mac",t2:"<b>FR · ع · EN</b>",t3:"<b>One-time payment</b>",badge:"cards per SRA3 sheet",
+  p1:"Missing bleed",p1s:"Extended cleanly, 3 mm or what you need.",p2:"RGB file",p2s:"Converted to CMYK before print.",p3:"Wrong size",p3s:"Back to the right size, text untouched.",p4:"Banner wider than the machine",p4s:"Split into panels for your machine.",
+  fh:'Everything the <span class="or">print shop</span> needs',fl:"Nothing changes without your approval. Your text is never touched.",
+  f1:"Checks, then fixes with your approval",f1p:"The panel lists what blocks printing: size, bleed, colours, low-resolution images. You tick, it fixes. Nothing more.",
+  f2:"Business card imposition",f2p:"25 cards per SRA3 sheet, edge to edge: one single cut between them, no cutting mistakes.",
+  f3:"Large format tiling",f3p:"Banners, billboards, walls: type your machine width (105 cm…). Vertical or horizontal panels, overlap, PDF, TIFF or JPG per panel.",
+  f4:"Stickers with cut line",f4p:"Contour, circle or rounded rectangle in CutContour spot colour, ready for the plotter.",
+  f5:"DTF",f5p:"Transparent PNG at 300 ppi or PDF/X-4, with mirror option. The white layer stays in the RIP.",
+  f6:"Laser cutting and engraving",f6p:"DXF, SVG or PDF at real size in mm, cut lines as 0.01 mm hairlines.",
+  f7:"Lighter print-ready PDF",f7p:"PDF/X-1a or X-4, fonts embedded, images optimised with no visible loss: fewer MB.",
+  f8:"Français, العربية, English",f8p:"The whole panel and every message switch language in one click.",
+  vh:'Watch it <span class="or">work</span>',vl:"17 seconds each, filmed with the real extension.",v1:"Cards: 25 per sheet",v2:"4 × 3 m billboard in 105 cm panels",v3:"Check, fix, in 3 languages",
+  fmh:'All your <span class="or">formats</span>',fm1:"Business cards",fm2:"Vouchers",fm3:"Flyers A5 · A4",fm4:"Brochures",fm5:"Menus",fm6:"Posters",fm7:"Roll-ups",fm8:"Banners",fm9:"Facades",fm10:"Billboard 4×3 m",fm11:"Walls",fm12:"Stickers",fm13:"Laser",fm14:"Custom size",
+  sh:'How it <span class="or">works</span>',s1:"Pick the format",s1p:"In the panel, or create a new document at the right size with guides.",s2:"Check",s2p:"Print Ready lists everything that will cause a print problem.",s3:"Approve",s3p:"Tick the fixes you accept. It applies only those.",s4:"Export",s4p:"Print PDF, card sheet, panels, DTF, laser: the right file for the right machine.",
+  ph:'One payment, <span class="or">lifetime licence</span>',pl:"One key per computer. Try it free: demo mode already runs the check.",
+  pl1:"Launch offer",pl1s:"1 PC · limited places",pl2:"Designer",pl2s:"1 PC · lifetime",pl3:"Print shop",pl3s:"3 PCs · lifetime",pl4:"Big print shop",pl4s:"per PC from the 4th",
+  i_all:"All features",i_up:"Version 1 updates",i_sup:"Help on WhatsApp",i_inst:"Installation help",i_ex:"E.g. 5 PCs = 1,890 MAD",choose:"Choose",
+  pay:"Pay by bank transfer (CIH Bank, Attijariwafa bank) or PayPal. Your key arrives on WhatsApp after payment.",
+  qh:'Common <span class="or">questions</span>',q1:"Which Illustrator versions?",a1:"Illustrator CC 2018 (version 22) and every newer version, on Windows and Mac.",
+  q2:"Does it change my design or text?",a2:"No. The panel first shows what it wants to fix and applies only what you tick. Text is never edited or outlined: fonts are embedded in the PDF.",
+  q3:"Can I try before buying?",a3:"Yes. Without a key, demo mode runs the full check of your files. The key unlocks fixes and exports.",
+  q4:"How do I get my key?",a4:"In the panel, click “Get a key”: WhatsApp opens with your computer ID. After payment you receive the key, paste it, done.",
+  q5:"What if I change computer?",a5:"Each key is tied to one computer. Message us on WhatsApp to move your licence.",
+  q6:"My machine prints 105 cm wide, does it work?",a6:"Yes. Type any machine width: Print Ready works out the panels and overlap, and exports each panel in the format your machine accepts.",
+  fh2:'Fewer mistakes. <span class="or">More prints.</span>',ft:"Print Ready by HFT · Elhassan Ftouhi · Casablanca",ft2:"Adobe and Illustrator are trademarks of Adobe. Print Ready is an independent extension."}
+};
+const FR = {}; document.querySelectorAll("[data-i]").forEach(e => { FR[e.dataset.i] = e.innerHTML; });
+const DEMO = { fr: "Bonjour, je veux la démo gratuite de Print Ready", ar: "السلام عليكم، أريد النسخة التجريبية المجانية من Print Ready", en: "Hello, I would like the free Print Ready demo" };
+const MSG = { fr: "Bonjour, je suis intéressé par Print Ready", ar: "السلام عليكم، أنا مهتم بـ Print Ready", en: "Hello, I'm interested in Print Ready" };
+function setWa(L) {
+  document.querySelectorAll("a.wa").forEach(a => {
+    const plan = a.dataset.plan ? " (" + a.dataset.plan + ")" : "";
+    const m = a.dataset.msg === "demo" ? DEMO[L] : MSG[L] + plan;
+    a.href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(m);
+  });
+}
+function setLang(L) {
+  const d = L === "fr" ? FR : T[L];
+  document.querySelectorAll("[data-i]").forEach(e => { const v = d[e.dataset.i] || FR[e.dataset.i]; if (v != null) e.innerHTML = v; });
+  document.documentElement.lang = L; document.documentElement.dir = L === "ar" ? "rtl" : "ltr";
+  document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === L));
+  setWa(L);
+  try { localStorage.setItem("pr_site_lang", L); } catch (e) {}
+}
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.l)));
+let start = "fr"; try { start = localStorage.getItem("pr_site_lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "fr"); } catch (e) {}
+setLang(T[start] || start === "fr" ? start : "fr");
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .12 }) : null;
+document.querySelectorAll(".reveal").forEach(e => io ? io.observe(e) : e.classList.add("in"));
+}
+</script>
+</body>
+</html>
