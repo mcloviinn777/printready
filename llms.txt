@@ -1,0 +1,37 @@
+# Print Ready by HFT
+
+> Print Ready is an Adobe Illustrator extension (CEP panel) made in Casablanca, Morocco, by graphic designer Elhassan Ftouhi (HFT). It checks a design for print problems, fixes only what the user approves, and exports the right file for the print shop. Interface in French, Arabic and English.
+
+## What it does
+- Checks size, bleed, CMYK colour mode, image resolution and guides; lists problems; fixes only the items the user ticks. Text is never edited or outlined (fonts are embedded in the PDF).
+- Exports print PDFs (PDF/X-1a or PDF/X-4) with optimised images for lighter files.
+- Business card imposition: up to 25 cards (85 x 55 mm) per SRA3 sheet, edge to edge with a single cut, or double cut; back side mirrored for work-and-turn.
+- Large format tiling ("recouvrement"): banners (bâche), billboards (e.g. 4 x 3 m, worked at 1:10), walls. The user types any machine width (e.g. 105 cm); panels are vertical or horizontal with overlap; export as one PDF, one PDF per panel, TIFF CMYK or JPG.
+- Stickers: CutContour spot-colour cut line (contour, circle, rounded rectangle) on its own layer, 0.25 pt, overprint.
+- DTF: transparent PNG with 300 ppi stored in the file, or PDF/X-4, optional mirror.
+- Laser: DXF in mm, SVG with real size in mm, or PDF; cut lines as 0.01 mm hairlines.
+- Presets: business cards, vouchers (DL 99 x 210 mm), flyers, brochures, menus, posters, roll-ups (85 x 200 cm), banners, facades, billboards, walls, stickers, DTF, laser, custom.
+
+## Requirements
+- Adobe Illustrator CC 2018 (version 22) or newer, Windows or macOS.
+
+## Pricing (one-time payment, lifetime licence, prices in Moroccan dirham MAD)
+- Launch offer: 390 MAD, 1 computer (limited places)
+- Designer: 590 MAD, 1 computer
+- Print shop: 1,290 MAD, 3 computers
+- Big print shop: +300 MAD per computer from the 4th (5 computers = 1,890 MAD)
+- One licence key per computer. Free demo (check-only mode). Payment by bank transfer (CIH Bank, Attijariwafa bank) or PayPal; key sent on WhatsApp.
+
+## Contact
+- WhatsApp: +212 634 364 422
+- Website: https://mcloviinn777.github.io/printready/ (French), https://mcloviinn777.github.io/printready/ar/ (Arabic), https://mcloviinn777.github.io/printready/en/ (English)
+
+## Guides (French)
+- [Fichier pour découpe et gravure laser](https://mcloviinn777.github.io/printready/guides/fichier-decoupe-laser-dxf-svg.html)
+- [Préparer un fichier DTF](https://mcloviinn777.github.io/printready/guides/fichier-dtf-png-300-dpi.html)
+- [Fond perdu sur Illustrator : le guide simple](https://mcloviinn777.github.io/printready/guides/fond-perdu-illustrator.html)
+- [Imposer des cartes de visite sur SRA3 ou A3](https://mcloviinn777.github.io/printready/guides/imposition-carte-de-visite.html)
+- [Préparer un fichier pour l'imprimerie : la checklist](https://mcloviinn777.github.io/printready/guides/preparer-fichier-imprimerie.html)
+- [Recouvrement : découper une bâche ou un billboard en lés](https://mcloviinn777.github.io/printready/guides/recouvrement-bache-billboard.html)
+- [Ligne de découpe pour stickers : CutContour](https://mcloviinn777.github.io/printready/guides/sticker-ligne-de-decoupe-cutcontour.html)
+- [Tailles standard d'impression](https://mcloviinn777.github.io/printready/guides/tailles-standard-impression.html)
