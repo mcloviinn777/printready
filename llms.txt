@@ -35,3 +35,17 @@
 - [Recouvrement : découper une bâche ou un billboard en lés](https://mcloviinn777.github.io/printready/guides/recouvrement-bache-billboard.html)
 - [Ligne de découpe pour stickers : CutContour](https://mcloviinn777.github.io/printready/guides/sticker-ligne-de-decoupe-cutcontour.html)
 - [Tailles standard d'impression](https://mcloviinn777.github.io/printready/guides/tailles-standard-impression.html)
+
+## Guides (Arabic)
+- [هامش القص في إليستريتور: الدليل البسيط](https://mcloviinn777.github.io/printready/guides/ar/hamish-alqass-bleed-illustrator.html)
+- [تجهيز ملف للمطبعة: قائمة التحقق](https://mcloviinn777.github.io/printready/guides/ar/tajhiz-malaf-lilmatbaa.html)
+- [مقاسات الطباعة القياسية](https://mcloviinn777.github.io/printready/guides/ar/maqasat-attibaa.html)
+- [ترتيب بطاقات الأعمال على SRA3 أو A3 (Imposition)](https://mcloviinn777.github.io/printready/guides/ar/tartib-bitaqat-alaamal-sra3.html)
+- [تقسيم الباش أو اللوحة الإشهارية إلى أشرطة](https://mcloviinn777.github.io/printready/guides/ar/taqsim-albach-billboard.html)
+- [ملف DTF وخط قص الستيكر](https://mcloviinn777.github.io/printready/guides/ar/malaf-dtf-sticker.html)
+
+## Video
+- Launch film (31 s): https://mcloviinn777.github.io/printready/video/launch.mp4
+
+## Social
+- Instagram: https://www.instagram.com/printready.ma/
