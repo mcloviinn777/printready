@@ -100,6 +100,12 @@ html[dir=rtl] .badge{right:auto;left:6%}
 .card.big img{border-radius:12px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card.big{grid-column:span 2}}
 @media(max-width:600px){.grid{grid-template-columns:1fr}.card.big{grid-column:auto;grid-template-columns:1fr}}
+.dsteps{display:grid;gap:16px;margin-top:8px}.dstep{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.dstep .dt{flex:1;min-width:200px}.dstep h3{margin:0 0 4px}.dstep p{margin:0}
+.dn{flex:0 0 46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(254,105,7,.15);color:var(--or);font-size:20px;font-weight:900}
+.dstep .btn{width:auto}.b-ig{background:linear-gradient(90deg,#f58529,#dd2a7b,#8134af);color:#fff}
+.is-locked{opacity:.35;filter:grayscale(1);cursor:not-allowed}.dstep.on .dn{background:var(--or);color:#fff}.dstep.flash{outline:2px solid var(--or)}
+.dnote{color:var(--mut);font-size:15px;margin-top:16px}
+@media(max-width:600px){.dstep .btn{width:100%}}
 /* videos */
 .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .vid{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#000}
@@ -174,7 +180,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="lead" data-i="lead">Print Ready vérifie vos designs, corrige le format, le fond perdu et les couleurs avec votre accord, puis exporte le bon fichier pour l'imprimerie : cartes, flyers, menus, roll-up, bâche, billboard, stickers, DTF et laser.</p>
       <div class="cta">
         <a class="btn b-wa wa" href="https://wa.me/212634364422?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20Print%20Ready" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"></path></svg><span data-i="cta1">Commander sur WhatsApp</span></a>
-        <a class="btn b-gh wa" data-msg="demo" href="https://wa.me/212634364422?text=Bonjour%2C%20je%20veux%20la%20d%C3%A9mo%20gratuite%20de%20Print%20Ready" target="_blank" rel="noopener" data-i="cta2">Démo gratuite</a>
+        <a class="btn b-gh" href="#demo" data-i="cta2">Démo gratuite</a>
       </div>
       <div class="trust"><span data-i="t1"><b>Illustrator CC 2018+</b> · Windows et Mac</span><span data-i="t2"><b>FR · ع · EN</b></span><span data-i="t3"><b>Paiement unique</b></span></div>
     </div>
@@ -245,6 +251,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </section>
 
+<section class="band" id="demo">
+  <div class="wrap" style="max-width:900px">
+    <div class="head reveal"><h2 data-i="dmh">Essayez-le <span class="or">gratuitement</span></h2><p class="lead" data-i="dml">La démo vérifie vos fichiers dans Illustrator : format, fond perdu, CMJN, résolution, texte trop près du bord. Windows et Mac, Illustrator CC 2018 et plus récent.</p></div>
+    <div class="dsteps">
+      <div class="card dstep reveal" id="dstep1"><b class="dn">1</b><div class="dt"><h3 data-i="ds1">Suivez @printready.ma</h3><p data-i="ds1p">Astuces d'impression, nouveautés et offres, chaque semaine.</p></div><a id="igFollow" class="btn b-ig" href="https://www.instagram.com/printready.ma/" target="_blank" rel="noopener" data-i="ds1b">Suivre sur Instagram</a></div>
+      <div class="card dstep reveal" id="dstep2"><b class="dn">2</b><div class="dt"><h3 data-i="ds2">Téléchargez la démo</h3><p data-i="ds2p">Un fichier .zip léger avec l'installateur Windows et Mac.</p></div><a id="dlDemo" class="btn b-or is-locked" href="download/PrintReady_Demo.zip" download="" aria-disabled="true" data-i="ds2b">Télécharger la démo</a></div>
+    </div>
+    <p class="dnote" data-i="dnote">Les corrections automatiques et les exports (PDF, imposition, bâches, stickers, DTF, laser) sont dans la version complète.</p>
+  </div>
+</section>
+
 <section class="band" id="prix">
   <div class="wrap">
     <div class="head reveal"><h2 data-i="ph">Un seul paiement, <span class="or">licence à vie</span></h2><p class="lead" data-i="pl">Une clé par ordinateur. Testez gratuitement : le mode démo fait déjà la vérification.</p></div>
@@ -254,7 +271,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="plan hot reveal"><div class="nm" data-i="pl3">Imprimerie</div><div class="pr">1 290 <small>MAD</small></div><div class="sb" data-i="pl3s">3 PC · licence à vie</div><ul><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_up">Mises à jour de la version 1</li><li data-i="i_inst">Aide à l'installation</li></ul><a class="btn b-or wa" data-plan="Imprimerie 3 PC" href="https://wa.me/212634364422?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20Print%20Ready%20(Imprimerie%203%20PC)" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
       <div class="plan reveal"><div class="nm" data-i="pl4">Grande imprimerie</div><div class="pr">+300 <small>MAD</small></div><div class="sb" data-i="pl4s">par PC à partir du 4e</div><ul><li data-i="i_ex">Ex. 5 PC = 1 890 MAD</li><li data-i="i_all">Toutes les fonctionnalités</li><li data-i="i_inst">Aide à l'installation</li></ul><a class="btn b-gh wa" data-plan="Grande imprimerie" href="https://wa.me/212634364422?text=Bonjour%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20Print%20Ready%20(Grande%20imprimerie)" target="_blank" rel="noopener" data-i="choose">Choisir</a></div>
     </div>
-    <p class="pay reveal"><a class="btn b-gh wa" data-msg="demo" href="https://wa.me/212634364422?text=Bonjour%2C%20je%20veux%20la%20d%C3%A9mo%20gratuite%20de%20Print%20Ready" target="_blank" rel="noopener" data-i="demo2">Demander la démo gratuite</a></p>
+    <p class="pay reveal"><a class="btn b-gh" href="#demo" data-i="demo2">Demander la démo gratuite</a></p>
     <p class="pay reveal" data-i="pay">Paiement par virement CIH Bank, Attijariwafa bank ou PayPal. Clé envoyée sur WhatsApp après paiement.</p>
   </div>
 </section>
@@ -297,6 +314,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 {const L="fr",WA="212634364422",DEMO={fr:"Bonjour, je veux la démo gratuite de Print Ready",ar:"السلام عليكم، أريد النسخة التجريبية المجانية من Print Ready",en:"Hello, I would like the free Print Ready demo"},MSG={fr:"Bonjour, je suis intéressé par Print Ready",ar:"السلام عليكم، أنا مهتم بـ Print Ready",en:"Hello, I'm interested in Print Ready"};
 document.querySelectorAll("a.wa").forEach(a=>{const p=a.dataset.plan?" ("+a.dataset.plan+")":"";a.href="https://wa.me/"+WA+"?text="+encodeURIComponent(a.dataset.msg==="demo"?DEMO[L]:MSG[L]+p);});
 const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}}),{threshold:.12}):null;
-document.querySelectorAll(".reveal").forEach(e=>io?io.observe(e):e.classList.add("in"));}
+document.querySelectorAll(".reveal").forEach(e=>io?io.observe(e):e.classList.add("in"));
+const dl=document.getElementById("dlDemo"),ig=document.getElementById("igFollow"),s1=document.getElementById("dstep1"),s2=document.getElementById("dstep2");
+function unlock(){if(!dl)return;dl.classList.remove("is-locked");dl.removeAttribute("aria-disabled");s1&&s1.classList.add("on");s2&&s2.classList.add("on");}
+try{if(localStorage.getItem("pr_ig"))unlock();}catch(e){}
+if(ig)ig.addEventListener("click",()=>{try{localStorage.setItem("pr_ig","1");}catch(e){}setTimeout(unlock,2500);});
+if(dl)dl.addEventListener("click",e=>{if(dl.classList.contains("is-locked")){e.preventDefault();s1.classList.add("flash");s1.scrollIntoView({behavior:"smooth",block:"center"});setTimeout(()=>s1.classList.remove("flash"),1500);}});}
 </script>
 </body></html>

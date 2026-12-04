@@ -22,6 +22,9 @@
 - Big print shop: +300 MAD per computer from the 4th (5 computers = 1,890 MAD)
 - One licence key per computer. Free demo (check-only mode). Payment by bank transfer (CIH Bank, Attijariwafa bank) or PayPal; key sent on WhatsApp.
 
+## Free demo
+- Check-only demo (Windows/Mac): https://mcloviinn777.github.io/printready/#demo
+
 ## Contact
 - WhatsApp: +212 634 364 422
 - Website: https://mcloviinn777.github.io/printready/ (French), https://mcloviinn777.github.io/printready/ar/ (Arabic), https://mcloviinn777.github.io/printready/en/ (English)
