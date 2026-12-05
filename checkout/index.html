@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Commande – Print Ready by HFT</title>
+<link rel="icon" href="../img/favicon.png">
+<meta name="theme-color" content="#100c0a">
+<style>
+:root{--bg:#100c0a;--bg2:#17110e;--card:#1c1511;--line:rgba(255,255,255,.1);--ink:#f6efe9;--mut:#b5a89e;--or:#fe6907;--ok:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Tahoma,sans-serif;line-height:1.5;min-height:100vh}
+[dir=rtl] body{font-family:Cairo,Tahoma,system-ui,sans-serif}
+a{color:inherit}
+nav{border-bottom:1px solid var(--line)}
+.w{max-width:640px;margin:0 auto;padding:0 18px}
+nav .w{display:flex;align-items:center;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.5px;text-decoration:none;direction:ltr}
+.brand span{color:var(--or)}
+.sp{flex:1}
+.lang a{font-size:14px;font-weight:700;color:var(--mut);text-decoration:none;margin-inline-start:12px}
+.lang a.on{color:var(--or)}
+h1{font-size:30px;line-height:1.15;margin:28px 0 6px}
+.lead{color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-top:18px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0}
+.row+.row{border-top:1px dashed var(--line)}
+.k{color:var(--mut)}
+.v{font-weight:800;text-align:end}
+.tot .v{font-size:26px;color:var(--or)}
+.step{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;margin-bottom:10px}
+.n{width:30px;height:30px;border-radius:50%;background:var(--or);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px;flex:none}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.tab{border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:14px;padding:12px;font-weight:800;font-size:15px;cursor:pointer}
+.tab.on{border-color:var(--or);background:rgba(254,105,7,.1)}
+.tab[disabled]{opacity:.4;cursor:not-allowed}
+.bank{background:var(--bg2);border-radius:14px;padding:14px}
+.f{margin-top:10px}
+.f label{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}
+.copy{display:flex;gap:8px;align-items:center;direction:ltr}
+.copy code{flex:1;background:#0b0807;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:ui-monospace,Consolas,monospace;font-size:15px;font-weight:700;letter-spacing:.5px;overflow-wrap:anywhere}
+.cb{border:0;background:rgba(255,255,255,.1);color:var(--ink);border-radius:10px;padding:10px 12px;font-weight:800;cursor:pointer;white-space:nowrap}
+.cb.ok{background:var(--ok);color:#062a14}
+.hint{font-size:14px;color:var(--mut);margin-top:10px}
+input,select{width:100%;background:#0b0807;border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:12px;font-size:16px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border-radius:999px;border:0;font-weight:900;font-size:17px;text-decoration:none;cursor:pointer;margin-top:14px;text-align:center;padding:10px 22px;line-height:1.25}
+.b-wa{background:var(--ok);color:#062a14}
+.b-gh{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid var(--line)}
+.trust{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:18px 0 40px;text-align:center;font-size:13px;color:var(--mut)}
+.trust b{display:block;color:var(--ink);font-size:20px}
+.pcs{display:flex;align-items:center;gap:10px}
+.pcs button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:22px;font-weight:900;cursor:pointer}
+.pcs output{min-width:40px;text-align:center;font-weight:900;font-size:20px}
+footer{color:var(--mut);font-size:13px;text-align:center;padding:24px 0 40px}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="brand" id="home" href="../"><img src="../img/logo.png" alt="" width="34" height="34"> PRINT <span>READY</span></a><span class="sp"></span><span class="lang"><a href="?l=fr" data-l="fr">FR</a><a href="?l=ar" data-l="ar">ع</a><a href="?l=en" data-l="en">EN</a></span></div></nav>
+<main class="w">
+  <h1 data-t="h1">Votre commande</h1>
+  <p class="lead" data-t="lead">Payez par virement, puis envoyez le reçu sur WhatsApp. Vous recevez la version complète et votre clé.</p>
+
+  <div class="card">
+    <div class="row"><span class="k" data-t="pack">Pack</span><span class="v" id="pName"></span></div>
+    <div class="row" id="pcRow"><span class="k" data-t="pcs">Ordinateurs</span><span class="v" id="pcV"></span></div>
+    <div class="row" id="pcPick" style="display:none"><span class="k" data-t="pcs">Ordinateurs</span><span class="pcs"><button type="button" id="pcMinus" aria-label="-">−</button><output id="pcN">4</output><button type="button" id="pcPlus" aria-label="+">+</button></span></div>
+    <div class="row"><span class="k" data-t="lic">Licence</span><span class="v" data-t="life">À vie · mises à jour incluses</span></div>
+    <div class="row"><span class="k" data-t="ref">N° de commande</span><span class="v" id="ref" dir="ltr"></span></div>
+    <div class="row tot"><span class="k" data-t="total">Total</span><span class="v" id="total" dir="ltr"></span></div>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">1</span><span data-t="s1">Payez par virement</span></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="bank">
+      <div class="f"><label data-t="holder">Bénéficiaire</label><div class="copy"><code id="holder"></code><button class="cb" data-c="holder" data-t="copy">Copier</button></div></div>
+      <div class="f"><label>RIB</label><div class="copy"><code id="rib"></code><button class="cb" data-c="rib" data-t="copy">Copier</button></div></div>
+      <div class="f"><label data-t="amount">Montant</label><div class="copy"><code id="amt"></code><button class="cb" data-c="amt" data-t="copy">Copier</button></div></div>
+      <div class="f"><label data-t="motif">Motif du virement</label><div class="copy"><code id="motif"></code><button class="cb" data-c="motif" data-t="copy">Copier</button></div></div>
+    </div>
+    <p class="hint" data-t="how">Depuis l'application de n'importe quelle banque marocaine (virement instantané possible), ou en versement dans une agence.</p>
+  </div>
+
+  <div class="card">
+    <div class="step"><span class="n">2</span><span data-t="s2">Envoyez le reçu</span></div>
+    <div class="f"><label data-t="name">Votre nom ou celui de l'imprimerie</label><input id="cName" autocomplete="name"></div>
+    <div class="f"><label data-t="mid">Machine ID (dans le panneau Print Ready démo)</label><input id="cMid" placeholder="PR-XXXXXXXX" dir="ltr" autocapitalize="characters" spellcheck="false"></div>
+    <a class="btn b-wa" id="paid" href="#" target="_blank" rel="noopener" data-t="paid">J'ai payé · envoyer le reçu sur WhatsApp</a>
+    <p class="hint" data-t="after"></p>
+    <a class="btn b-gh" id="ask" href="#" target="_blank" rel="noopener" data-t="ask">Une question avant de payer ?</a>
+  </div>
+
+  <div class="trust"><div><b>✓</b><span data-t="t1">Paiement unique</span></div><div><b>⚡</b><span data-t="t2">Clé en quelques minutes</span></div><div><b>🇲🇦</b><span data-t="t3">Support WhatsApp</span></div></div>
+</main>
+<footer>Print Ready by HFT · Elhassan Ftouhi · Casablanca · <bdi dir="ltr">+212 634 364 422</bdi></footer>
+
+<script>
+(function(){
+var WA="212634364422";
+// Bank accounts shown on this page. Leave rib empty to hide a bank.
+var BANKS=[
+  {id:"cih",name:"CIH Bank",holder:"ELHASSAN FTOUHI",rib:"230 787 4927953211003800 06"},
+  {id:"awb",name:"Attijariwafa bank",holder:"ELHASSAN FTOUHI",rib:""}
+];
+var PLANS={
+  launch:{fr:"Offre de lancement",ar:"عرض الإطلاق",en:"Launch offer",pc:1,price:390},
+  designer:{fr:"Designer",ar:"مصمم",en:"Designer",pc:1,price:590},
+  shop:{fr:"Imprimerie",ar:"مطبعة",en:"Print shop",pc:3,price:1290},
+  big:{fr:"Grande imprimerie",ar:"مطبعة كبيرة",en:"Large print shop",pc:4,price:0}
+};
+var T={
+ fr:{h1:"Votre commande",lead:"Payez par virement, puis envoyez le reçu sur WhatsApp. Vous recevez la version complète et votre clé.",pack:"Pack",pcs:"Ordinateurs",lic:"Licence",life:"À vie · mises à jour incluses",ref:"N° de commande",total:"Total",s1:"Payez par virement",holder:"Bénéficiaire",copy:"Copier",copied:"Copié ✓",amount:"Montant",motif:"Motif du virement",how:"Depuis l'application de n'importe quelle banque marocaine (virement instantané possible), ou en versement dans une agence.",s2:"Envoyez le reçu",name:"Votre nom ou celui de l'imprimerie",mid:"Machine ID (dans le panneau Print Ready démo)",paid:"J'ai payé · envoyer le reçu sur WhatsApp",after:"Joignez la capture du virement. Dès que le paiement est confirmé, vous recevez sur WhatsApp la version complète et la clé de votre ordinateur.",ask:"Une question avant de payer ?",t1:"Paiement unique",t2:"Clé en quelques minutes",t3:"Support WhatsApp",
+   msgPaid:"Bonjour, j'ai payé ma commande Print Ready.\nCommande : {ref}\nPack : {plan} ({pc} PC)\nMontant : {amt}\nBanque : {bank}\nNom : {name}\nMachine ID : {mid}\n(Je joins le reçu du virement)",msgAsk:"Bonjour, j'ai une question sur le pack {plan} de Print Ready ({amt})."},
+ ar:{h1:"طلبك",lead:"ادفع بالتحويل البنكي، ثم أرسل الوصل على واتساب. تتوصل بالنسخة الكاملة ومفتاح الترخيص.",pack:"الباقة",pcs:"عدد الحواسيب",lic:"الترخيص",life:"مدى الحياة · التحديثات مجانية",ref:"رقم الطلب",total:"المجموع",s1:"ادفع بالتحويل البنكي",holder:"المستفيد",copy:"نسخ",copied:"تم النسخ ✓",amount:"المبلغ",motif:"سبب التحويل",how:"من تطبيق أي بنك مغربي (التحويل الفوري ممكن)، أو بالإيداع في الوكالة.",s2:"أرسل الوصل",name:"اسمك أو اسم المطبعة",mid:"Machine ID (في لوحة Print Ready التجريبية)",paid:"دفعت · أرسل الوصل على واتساب",after:"أرفق صورة التحويل. بمجرد تأكيد الدفع، تتوصل على واتساب بالنسخة الكاملة ومفتاح حاسوبك.",ask:"عندك سؤال قبل الدفع؟",t1:"دفعة واحدة",t2:"المفتاح في دقائق",t3:"دعم على واتساب",
+   msgPaid:"السلام عليكم، دفعت طلب Print Ready.\nرقم الطلب: {ref}\nالباقة: {plan} ({pc} PC)\nالمبلغ: {amt}\nالبنك: {bank}\nالاسم: {name}\nMachine ID: {mid}\n(مرفق وصل التحويل)",msgAsk:"السلام عليكم، عندي سؤال على باقة {plan} ديال Print Ready ({amt})."},
+ en:{h1:"Your order",lead:"Pay by bank transfer, then send the receipt on WhatsApp. You get the full version and your key.",pack:"Pack",pcs:"Computers",lic:"Licence",life:"Lifetime · updates included",ref:"Order no.",total:"Total",s1:"Pay by bank transfer",holder:"Beneficiary",copy:"Copy",copied:"Copied ✓",amount:"Amount",motif:"Transfer reference",how:"From any Moroccan bank app (instant transfer possible), or by cash deposit at a branch. From abroad: international transfer to the same RIB.",s2:"Send the receipt",name:"Your name or your print shop's",mid:"Machine ID (shown in the Print Ready demo panel)",paid:"I've paid · send the receipt on WhatsApp",after:"Attach the transfer screenshot. As soon as the payment is confirmed, you get the full version and your computer's key on WhatsApp.",ask:"A question before paying?",t1:"One-time payment",t2:"Key in minutes",t3:"WhatsApp support",
+   msgPaid:"Hello, I've paid my Print Ready order.\nOrder: {ref}\nPack: {plan} ({pc} PC)\nAmount: {amt}\nBank: {bank}\nName: {name}\nMachine ID: {mid}\n(Transfer receipt attached)",msgAsk:"Hello, I have a question about the Print Ready {plan} pack ({amt})."}
+};
+var q=new URLSearchParams(location.search);
+var L=T[q.get("l")]?q.get("l"):(document.referrer.indexOf("/ar/")>0?"ar":document.referrer.indexOf("/en/")>0?"en":"fr");
+var P=PLANS[q.get("p")]?q.get("p"):"designer";
+var pc=PLANS[P].pc;if(P==="big"){pc=Math.max(4,parseInt(q.get("n"))||4);}
+var ref;try{ref=sessionStorage.getItem("pr_ref");}catch(e){}
+if(!ref){var d=new Date();ref="PR-"+String(d.getFullYear()).slice(2)+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)+"-"+Math.random().toString(36).slice(2,6).toUpperCase();try{sessionStorage.setItem("pr_ref",ref);}catch(e){}}
+var banks=BANKS.filter(function(b){return b.rib;}),bank=banks[0];
+function $(i){return document.getElementById(i);}
+function price(){return P==="big"?1290+(pc-3)*300:PLANS[P].price;}
+function fmt(n){return n.toLocaleString("fr-FR").replace(/ | /g," ")+" MAD";}
+function fill(s){return s.replace("{ref}",ref).replace("{plan}",PLANS[P][L]).replace("{pc}",pc).replace("{amt}",fmt(price())).replace("{bank}",bank?bank.name:"").replace("{name}",$("cName").value.trim()||"-").replace("{mid}",$("cMid").value.trim().toUpperCase()||"-");}
+function render(){
+  var t=T[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
+  document.querySelectorAll("[data-t]").forEach(function(e){if(t[e.dataset.t])e.textContent=t[e.dataset.t];});
+  document.querySelectorAll(".lang a").forEach(function(a){a.classList.toggle("on",a.dataset.l===L);a.href="?l="+a.dataset.l+"&p="+P+(P==="big"?"&n="+pc:"");});
+  $("home").href=L==="fr"?"../":"../"+L+"/";
+  $("pName").textContent=PLANS[P][L];
+  $("pcRow").style.display=P==="big"?"none":"";$("pcPick").style.display=P==="big"?"":"none";
+  $("pcV").textContent=pc;$("pcN").value=pc;$("pcN").textContent=pc;
+  $("ref").textContent=ref;$("total").textContent=fmt(price());
+  $("tabs").innerHTML="";
+  BANKS.forEach(function(b){var x=document.createElement("button");x.type="button";x.className="tab"+(bank&&b.id===bank.id?" on":"");x.textContent=b.name;if(!b.rib)x.disabled=true;x.onclick=function(){bank=b;render();};$("tabs").appendChild(x);});
+  if(bank){$("holder").textContent=bank.holder;$("rib").textContent=bank.rib;}
+  $("amt").textContent=fmt(price());$("motif").textContent=ref;
+  $("paid").href="https://wa.me/"+WA+"?text="+encodeURIComponent(fill(t.msgPaid));
+  $("ask").href="https://wa.me/"+WA+"?text="+encodeURIComponent(fill(t.msgAsk));
+}
+$("pcMinus").onclick=function(){if(pc>4){pc--;render();}};
+$("pcPlus").onclick=function(){if(pc<50){pc++;render();}};
+$("cName").addEventListener("input",render);$("cMid").addEventListener("input",render);
+document.querySelectorAll(".cb").forEach(function(b){b.onclick=function(){var v=$(b.dataset.c).textContent;if(b.dataset.c==="rib")v=v.replace(/\s/g,"");if(b.dataset.c==="amt")v=String(price());
+  (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).catch(function(){var a=document.createElement("textarea");a.value=v;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();})
+  .finally(function(){b.textContent=T[L].copied;b.classList.add("ok");setTimeout(function(){b.textContent=T[L].copy;b.classList.remove("ok");},1500);});};});
+render();
+})();
+</script>
+</body>
+</html>
