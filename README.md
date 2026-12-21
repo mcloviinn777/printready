@@ -5,7 +5,7 @@
 Français · العربية · English</p>
 
 <p align="center">
-  <a href="https://mcloviinn777.github.io/printready/checkout/?l=en&p=life"><b>Buy Print Ready · 1,500 MAD</b></a> ·
+  <a href="https://mcloviinn777.github.io/printready/en/#commande"><b>Buy Print Ready · 1,500 MAD</b></a> ·
   <a href="https://mcloviinn777.github.io/printready/en/">Website</a> ·
   <a href="https://wa.me/212634364422">WhatsApp</a> ·
   <a href="https://www.instagram.com/printready.ma/">Instagram</a>
@@ -30,7 +30,7 @@ Adobe Illustrator extension that makes your designs **ready for the print shop**
 Adobe Illustrator CC 2018 (v22) or newer — Windows or macOS.
 
 ### How to get it
-1. Pay **1,500 MAD once** per computer by bank transfer on the [order page](https://mcloviinn777.github.io/printready/checkout/?l=en&p=life).
+1. Pay **1,500 MAD once** per computer by bank transfer on the [order page](https://mcloviinn777.github.io/printready/en/#commande).
 2. Send the receipt on WhatsApp (+212 634 364 422).
 3. You receive the installer and your computer's key. Install, paste the key, and it's yours for life.
 

@@ -17,7 +17,7 @@
 
 ## Pricing (one-time payment, prices in Moroccan dirham MAD)
 - Lifetime licence: 1,500 MAD once per computer. No subscription, no renewal.
-- One key per computer, no end date. Payment by bank transfer (CIH Bank or Attijariwafa bank) from https://mcloviinn777.github.io/printready/checkout/ ; the installer and key are sent on WhatsApp after payment.
+- One key per computer, no end date. Payment by bank transfer (CIH Bank or Attijariwafa bank) from https://mcloviinn777.github.io/printready/#commande ; the installer and key are sent on WhatsApp after payment.
 - There is no free version or demo download.
 
 ## Contact
