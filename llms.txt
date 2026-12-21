@@ -15,15 +15,10 @@
 ## Requirements
 - Adobe Illustrator CC 2018 (version 22) or newer, Windows or macOS.
 
-## Pricing (monthly subscription only, no commitment, prices in Moroccan dirham MAD)
-- Free check with no key (Check and New document); fixes and exports need a subscription
-- Designer: 150 MAD / month, 1 computer
-- Print shop: 249 MAD / month, 3 computers
-- Big print shop: +69 MAD / month per computer from the 4th (5 computers = 387 MAD / month)
-- Every update included. One key per computer, valid until the end of the paid period. The free version checks files; everything else needs a subscription. Payment by bank transfer (CIH Bank, Attijariwafa bank) or PayPal; key sent on WhatsApp.
-
-## Free version
-- Download for free: https://mcloviinn777.github.io/printready/download/PrintReady_Illustrator.zip — Check works without a key; press Unlock in the panel to subscribe.
+## Pricing (one-time payment, prices in Moroccan dirham MAD)
+- Lifetime licence: 1,500 MAD once per computer. No subscription, no renewal.
+- One key per computer, no end date. Payment by bank transfer (CIH Bank or Attijariwafa bank) from https://mcloviinn777.github.io/printready/checkout/ ; the installer and key are sent on WhatsApp after payment.
+- There is no free version or demo download.
 
 ## Contact
 - WhatsApp: +212 634 364 422

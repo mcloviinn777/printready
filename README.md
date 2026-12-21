@@ -5,7 +5,7 @@
 Français · العربية · English</p>
 
 <p align="center">
-  <a href="https://github.com/mcloviinn777/printready/raw/main/download/PrintReady_Illustrator.zip"><b>⬇ Download Print Ready (free check)</b></a> ·
+  <a href="https://mcloviinn777.github.io/printready/checkout/?l=en&p=life"><b>Buy Print Ready · 1,500 MAD</b></a> ·
   <a href="https://mcloviinn777.github.io/printready/en/">Website</a> ·
   <a href="https://wa.me/212634364422">WhatsApp</a> ·
   <a href="https://www.instagram.com/printready.ma/">Instagram</a>
@@ -29,22 +29,13 @@ Adobe Illustrator extension that makes your designs **ready for the print shop**
 ### Requirements
 Adobe Illustrator CC 2018 (v22) or newer — Windows or macOS.
 
-### Install
-1. Download **PrintReady_Illustrator.zip** below and unzip it.
-2. Windows: double-click `install_windows.bat` — Mac: open `install_mac.command`.
-3. Restart Illustrator → **Window › Extensions › Print Ready**.
-4. Press **Check**: it works for free, with no key. To fix and export, press **Unlock** and subscribe.
+### How to get it
+1. Pay **1,500 MAD once** per computer by bank transfer on the [order page](https://mcloviinn777.github.io/printready/checkout/?l=en&p=life).
+2. Send the receipt on WhatsApp (+212 634 364 422).
+3. You receive the installer and your computer's key. Install, paste the key, and it's yours for life.
 
-Guides (FR / AR PDF) are inside the zip.
-
-### Try it for free
-1. **[Download PrintReady_Illustrator.zip](https://github.com/mcloviinn777/printready/raw/main/download/PrintReady_Illustrator.zip)** and unzip it.
-2. Windows: double-click `install_windows.bat` — Mac: open `install_mac.command`.
-3. Restart Illustrator → **Window › Extensions › Print Ready**.
-4. Press **Check**: free, no key needed. To fix and export, press **Unlock** in the panel, subscribe, and paste the key you receive.
-
-### Pricing (after the test)
-Monthly, no commitment: **Designer 150 MAD** (1 PC) · **Print shop 249 MAD** (3 PCs) · +69 MAD per extra PC. Every update included.
+### Pricing
+**Lifetime licence: 1,500 MAD** per computer, one-time payment. No subscription.
 
 ---
 Made in Casablanca by **HFT — Elhassan Ftouhi** · WhatsApp +212 634 364 422 · [@printready.ma](https://www.instagram.com/printready.ma/)

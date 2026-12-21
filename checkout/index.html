@@ -65,8 +65,8 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:24px 0 40px}
   <div class="card">
     <div class="row"><span class="k" data-t="pack">Pack</span><span class="v" id="pName"></span></div>
     <div class="row" id="pcRow"><span class="k" data-t="pcs">Ordinateurs</span><span class="v" id="pcV"></span></div>
-    <div class="row" id="pcPick" style="display:none"><span class="k" data-t="pcs">Ordinateurs</span><span class="pcs"><button type="button" id="pcMinus" aria-label="-">−</button><output id="pcN">4</output><button type="button" id="pcPlus" aria-label="+">+</button></span></div>
-    <div class="row"><span class="k" data-t="lic">Abonnement</span><span class="v" id="per"></span></div>
+    <div class="row" id="pcPick" style="display:none"><span class="k" data-t="pcs">Ordinateurs</span><span class="pcs"><button type="button" id="pcMinus" aria-label="-">−</button><output id="pcN">1</output><button type="button" id="pcPlus" aria-label="+">+</button></span></div>
+    <div class="row"><span class="k" data-t="lic">Paiement</span><span class="v" id="per"></span></div>
     <div class="row"><span class="k" data-t="until">Clé valable</span><span class="v" id="perTxt"></span></div>
     <div class="row"><span class="k" data-t="ref">N° de commande</span><span class="v" id="ref" dir="ltr"></span></div>
     <div class="row tot"><span class="k" data-t="total">Total</span><span class="v" id="total" dir="ltr"></span></div>
@@ -87,13 +87,13 @@ footer{color:var(--mut);font-size:13px;text-align:center;padding:24px 0 40px}
   <div class="card">
     <div class="step"><span class="n">2</span><span data-t="s2">Envoyez le reçu</span></div>
     <div class="f"><label data-t="name">Votre nom ou celui de l'imprimerie</label><input id="cName" autocomplete="name"></div>
-    <div class="f"><label data-t="mid">Machine ID (dans le panneau Print Ready démo)</label><input id="cMid" placeholder="PR-XXXXXXXX" dir="ltr" autocapitalize="characters" spellcheck="false"></div>
+    <div class="f"><label data-t="mid">Machine ID (dans le panneau Print Ready)</label><input id="cMid" placeholder="PR-XXXXXXXX" dir="ltr" autocapitalize="characters" spellcheck="false"></div>
     <a class="btn b-wa" id="paid" href="#" target="_blank" rel="noopener" data-t="paid">J'ai payé · envoyer le reçu sur WhatsApp</a>
     <p class="hint" data-t="after"></p>
     <a class="btn b-gh" id="ask" href="#" target="_blank" rel="noopener" data-t="ask">Une question avant de payer ?</a>
   </div>
 
-  <div class="trust"><div><b>✓</b><span data-t="t1">Sans engagement</span></div><div><b>⚡</b><span data-t="t2">Clé en quelques minutes</span></div><div><b>🇲🇦</b><span data-t="t3">Support WhatsApp</span></div></div>
+  <div class="trust"><div><b>✓</b><span data-t="t1">Paiement unique</span></div><div><b>⚡</b><span data-t="t2">Clé en quelques minutes</span></div><div><b>🇲🇦</b><span data-t="t3">Support WhatsApp</span></div></div>
 </main>
 <footer>Print Ready by HFT · Elhassan Ftouhi · Casablanca · <bdi dir="ltr">+212 634 364 422</bdi></footer>
 
@@ -105,43 +105,39 @@ var BANKS=[
   {id:"cih",name:"CIH Bank",holder:"ELHASSAN FTOUHI",rib:"230 787 4927953211003800 06"},
   {id:"awb",name:"Attijariwafa bank",holder:"ELHASSAN FTOUHI",rib:"007 330 0004632300402837 37"}
 ];
-// Subscription prices in MAD per month (monthly only).
-var EXTRA=69;
+// One-time lifetime licence, price in MAD per computer.
 var PLANS={
-  designer:{fr:"Designer",ar:"مصمم",en:"Designer",pc:1,price:150},
-  shop:{fr:"Imprimerie",ar:"مطبعة",en:"Print shop",pc:3,price:249},
-  big:{fr:"Grande imprimerie",ar:"مطبعة كبيرة",en:"Large print shop",pc:4,price:0}
+  life:{fr:"Licence à vie",ar:"ترخيص مدى الحياة",en:"Lifetime licence",pc:1,price:1500}
 };
 var T={
- fr:{h1:"Votre commande",lead:"Payez par virement, puis envoyez le reçu sur WhatsApp. Vous recevez la version complète et votre clé. Sans engagement : vous renouvelez seulement si vous voulez continuer.",pack:"Pack",pcs:"Ordinateurs",lic:"Abonnement",until:"Clé valable",m:"Mensuel",y:"Annuel · 2 mois offerts",mt:"1 mois · mises à jour incluses",yt:"12 mois · mises à jour incluses",pm:"mensuel",py:"annuel",ref:"N° de commande",total:"Total",s1:"Payez par virement",holder:"Bénéficiaire",copy:"Copier",copied:"Copié ✓",amount:"Montant",motif:"Motif du virement",how:"Depuis l'application de n'importe quelle banque marocaine (virement instantané possible), ou en versement dans une agence.",s2:"Envoyez le reçu",name:"Votre nom ou celui de l'imprimerie",mid:"Machine ID (dans le panneau Print Ready)",paid:"J'ai payé · envoyer le reçu sur WhatsApp",after:"Joignez la capture du virement. Dès que le paiement est confirmé, vous recevez sur WhatsApp la version complète et la clé de votre ordinateur.",ask:"Une question avant de payer ?",t1:"Sans engagement",t2:"Clé en quelques minutes",t3:"Support WhatsApp",
+ fr:{h1:"Votre commande",lead:"Payez une seule fois par virement, puis envoyez le reçu sur WhatsApp. Vous recevez le fichier d'installation et votre clé, valable à vie.",pack:"Pack",pcs:"Ordinateurs",lic:"Paiement",until:"Clé valable",m:"Unique, une seule fois",y:"Annuel · 2 mois offerts",mt:"À vie, sans date de fin",yt:"12 mois · mises à jour incluses",pm:"mensuel",py:"annuel",ref:"N° de commande",total:"Total",s1:"Payez par virement",holder:"Bénéficiaire",copy:"Copier",copied:"Copié ✓",amount:"Montant",motif:"Motif du virement",how:"Depuis l'application de n'importe quelle banque marocaine (virement instantané possible), ou en versement dans une agence.",s2:"Envoyez le reçu",name:"Votre nom ou celui de l'imprimerie",mid:"Machine ID (dans le panneau Print Ready)",paid:"J'ai payé · envoyer le reçu sur WhatsApp",after:"Joignez la capture du virement. Dès que le paiement est confirmé, vous recevez sur WhatsApp la version complète et la clé de votre ordinateur.",ask:"Une question avant de payer ?",t1:"Paiement unique",t2:"Clé en quelques minutes",t3:"Support WhatsApp",
    msgPaid:"Bonjour, j'ai payé ma commande Print Ready.\nCommande : {ref}\nPack : {plan} ({pc} PC) · {per}\nMontant : {amt}\nBanque : {bank}\nNom : {name}\nMachine ID : {mid}\n(Je joins le reçu du virement)",msgAsk:"Bonjour, j'ai une question sur le pack {plan} de Print Ready ({amt})."},
- ar:{h1:"طلبك",lead:"ادفع بالتحويل البنكي، ثم أرسل الوصل على واتساب. تتوصل بالنسخة الكاملة ومفتاح الترخيص. بدون التزام: تجدد فقط إذا أردت الاستمرار.",pack:"الباقة",pcs:"عدد الحواسيب",lic:"الاشتراك",until:"المفتاح صالح",m:"شهري",y:"سنوي · شهران مجاناً",mt:"شهر واحد · التحديثات مجانية",yt:"12 شهراً · التحديثات مجانية",pm:"شهري",py:"سنوي",ref:"رقم الطلب",total:"المجموع",s1:"ادفع بالتحويل البنكي",holder:"المستفيد",copy:"نسخ",copied:"تم النسخ ✓",amount:"المبلغ",motif:"سبب التحويل",how:"من تطبيق أي بنك مغربي (التحويل الفوري ممكن)، أو بالإيداع في الوكالة.",s2:"أرسل الوصل",name:"اسمك أو اسم المطبعة",mid:"Machine ID (في لوحة Print Ready)",paid:"دفعت · أرسل الوصل على واتساب",after:"أرفق صورة التحويل. بمجرد تأكيد الدفع، تتوصل على واتساب بالنسخة الكاملة ومفتاح حاسوبك.",ask:"عندك سؤال قبل الدفع؟",t1:"دفعة واحدة",t2:"المفتاح في دقائق",t3:"دعم على واتساب",
+ ar:{h1:"طلبك",lead:"ادفع مرة واحدة بالتحويل البنكي، ثم أرسل الوصل على واتساب. تتوصل بملف التثبيت ومفتاحك، صالح مدى الحياة.",pack:"الباقة",pcs:"عدد الحواسيب",lic:"الدفع",until:"المفتاح صالح",m:"دفعة واحدة",y:"سنوي · شهران مجاناً",mt:"مدى الحياة، بدون تاريخ انتهاء",yt:"12 شهراً · التحديثات مجانية",pm:"شهري",py:"سنوي",ref:"رقم الطلب",total:"المجموع",s1:"ادفع بالتحويل البنكي",holder:"المستفيد",copy:"نسخ",copied:"تم النسخ ✓",amount:"المبلغ",motif:"سبب التحويل",how:"من تطبيق أي بنك مغربي (التحويل الفوري ممكن)، أو بالإيداع في الوكالة.",s2:"أرسل الوصل",name:"اسمك أو اسم المطبعة",mid:"Machine ID (في لوحة Print Ready)",paid:"دفعت · أرسل الوصل على واتساب",after:"أرفق صورة التحويل. بمجرد تأكيد الدفع، تتوصل على واتساب بالنسخة الكاملة ومفتاح حاسوبك.",ask:"عندك سؤال قبل الدفع؟",t1:"دفعة واحدة",t2:"المفتاح في دقائق",t3:"دعم على واتساب",
    msgPaid:"السلام عليكم، دفعت طلب Print Ready.\nرقم الطلب: {ref}\nالباقة: {plan} ({pc} PC) · {per}\nالمبلغ: {amt}\nالبنك: {bank}\nالاسم: {name}\nMachine ID: {mid}\n(مرفق وصل التحويل)",msgAsk:"السلام عليكم، عندي سؤال على باقة {plan} ديال Print Ready ({amt})."},
- en:{h1:"Your order",lead:"Pay by bank transfer, then send the receipt on WhatsApp. You get the full version and your key. No commitment: renew only if you want to keep going.",pack:"Pack",pcs:"Computers",lic:"Subscription",until:"Key valid",m:"Monthly",y:"Yearly · 2 months free",mt:"1 month · updates included",yt:"12 months · updates included",pm:"monthly",py:"yearly",ref:"Order no.",total:"Total",s1:"Pay by bank transfer",holder:"Beneficiary",copy:"Copy",copied:"Copied ✓",amount:"Amount",motif:"Transfer reference",how:"From any Moroccan bank app (instant transfer possible), or by cash deposit at a branch. From abroad: international transfer to the same RIB.",s2:"Send the receipt",name:"Your name or your print shop's",mid:"Machine ID (shown in the Print Ready panel)",paid:"I've paid · send the receipt on WhatsApp",after:"Attach the transfer screenshot. As soon as the payment is confirmed, you get the full version and your computer's key on WhatsApp.",ask:"A question before paying?",t1:"No commitment",t2:"Key in minutes",t3:"WhatsApp support",
+ en:{h1:"Your order",lead:"Pay once by bank transfer, then send the receipt on WhatsApp. You get the installer and your key, valid for life.",pack:"Pack",pcs:"Computers",lic:"Payment",until:"Key valid",m:"One-time",y:"Yearly · 2 months free",mt:"For life, no end date",yt:"12 months · updates included",pm:"monthly",py:"yearly",ref:"Order no.",total:"Total",s1:"Pay by bank transfer",holder:"Beneficiary",copy:"Copy",copied:"Copied ✓",amount:"Amount",motif:"Transfer reference",how:"From any Moroccan bank app (instant transfer possible), or by cash deposit at a branch. From abroad: international transfer to the same RIB.",s2:"Send the receipt",name:"Your name or your print shop's",mid:"Machine ID (shown in the Print Ready panel)",paid:"I've paid · send the receipt on WhatsApp",after:"Attach the transfer screenshot. As soon as the payment is confirmed, you get the full version and your computer's key on WhatsApp.",ask:"A question before paying?",t1:"One-time payment",t2:"Key in minutes",t3:"WhatsApp support",
    msgPaid:"Hello, I've paid my Print Ready order.\nOrder: {ref}\nPack: {plan} ({pc} PC) · {per}\nAmount: {amt}\nBank: {bank}\nName: {name}\nMachine ID: {mid}\n(Transfer receipt attached)",msgAsk:"Hello, I have a question about the Print Ready {plan} pack ({amt})."}
 };
 var q=new URLSearchParams(location.search);
 var L=T[q.get("l")]?q.get("l"):(document.referrer.indexOf("/ar/")>0?"ar":document.referrer.indexOf("/en/")>0?"en":"fr");
-var P=PLANS[q.get("p")]?q.get("p"):"designer";
+var P="life";
 var PER="month";
-var pc=PLANS[P].pc;if(P==="big"){pc=Math.max(4,parseInt(q.get("n"))||4);}
+var pc=Math.min(50,Math.max(1,parseInt(q.get("n"))||(q.get("p")==="shop"?3:1)));
 var ref;try{ref=sessionStorage.getItem("pr_ref");}catch(e){}
 if(!ref){var d=new Date();ref="PR-"+String(d.getFullYear()).slice(2)+("0"+(d.getMonth()+1)).slice(-2)+("0"+d.getDate()).slice(-2)+"-"+Math.random().toString(36).slice(2,6).toUpperCase();try{sessionStorage.setItem("pr_ref",ref);}catch(e){}}
 var banks=BANKS.filter(function(b){return b.rib;}),bank=banks[0];
 function $(i){return document.getElementById(i);}
-function monthly(){return P==="big"?PLANS.shop.price+(pc-3)*EXTRA:PLANS[P].price;}
-function price(){return monthly()*(PER==="year"?10:1);}
+function price(){return PLANS.life.price*pc;}
 function fmt(n){return n.toLocaleString("fr-FR").replace(/ | /g," ")+" MAD";}
-function fill(s){return s.replace("{ref}",ref).replace("{plan}",PLANS[P][L]).replace("{pc}",pc).replace("{per}",T[L][PER==="year"?"py":"pm"]).replace("{amt}",fmt(price())).replace("{bank}",bank?bank.name:"").replace("{name}",$("cName").value.trim()||"-").replace("{mid}",$("cMid").value.trim().toUpperCase()||"-");}
+function fill(s){return s.replace("{ref}",ref).replace("{plan}",PLANS[P][L]).replace("{pc}",pc).replace("{per}",T[L].m).replace("{amt}",fmt(price())).replace("{bank}",bank?bank.name:"").replace("{name}",$("cName").value.trim()||"-").replace("{mid}",$("cMid").value.trim().toUpperCase()||"-");}
 function render(){
   var t=T[L];document.documentElement.lang=L;document.documentElement.dir=L==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-t]").forEach(function(e){if(t[e.dataset.t])e.textContent=t[e.dataset.t];});
-  document.querySelectorAll(".lang a").forEach(function(a){a.classList.toggle("on",a.dataset.l===L);a.href="?l="+a.dataset.l+"&p="+P+(P==="big"?"&n="+pc:"")+"";});
+  document.querySelectorAll(".lang a").forEach(function(a){a.classList.toggle("on",a.dataset.l===L);a.href="?l="+a.dataset.l+"&p=life&n="+pc;});
   $("per").textContent=t.m;
   $("perTxt").textContent=t[PER==="year"?"yt":"mt"];
   $("home").href=L==="fr"?"../":"../"+L+"/";
   $("pName").textContent=PLANS[P][L];
-  $("pcRow").style.display=P==="big"?"none":"";$("pcPick").style.display=P==="big"?"":"none";
+  $("pcRow").style.display="none";$("pcPick").style.display="";
   $("pcV").textContent=pc;$("pcN").value=pc;$("pcN").textContent=pc;
   $("ref").textContent=ref;$("total").textContent=fmt(price());
   $("tabs").innerHTML="";
@@ -151,7 +147,7 @@ function render(){
   $("paid").href="https://wa.me/"+WA+"?text="+encodeURIComponent(fill(t.msgPaid));
   $("ask").href="https://wa.me/"+WA+"?text="+encodeURIComponent(fill(t.msgAsk));
 }
-$("pcMinus").onclick=function(){if(pc>4){pc--;render();}};
+$("pcMinus").onclick=function(){if(pc>1){pc--;render();}};
 $("pcPlus").onclick=function(){if(pc<50){pc++;render();}};
 $("cName").addEventListener("input",render);$("cMid").addEventListener("input",render);
 document.querySelectorAll(".cb").forEach(function(b){b.onclick=function(){var v=$(b.dataset.c).textContent;if(b.dataset.c==="rib")v=v.replace(/\s/g,"");if(b.dataset.c==="amt")v=String(price());
